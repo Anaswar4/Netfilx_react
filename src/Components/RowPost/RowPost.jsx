@@ -29,7 +29,7 @@ function RowPost(props) {
       if (trailer) {
         setUrlId(trailer.key)
       } else {
-        setErrorMsg('Trailer not available ') 
+         alert('Sorry, trailer not available for this movie ') 
       }
     })
     .catch((error) => console.log('API Error:', error))
