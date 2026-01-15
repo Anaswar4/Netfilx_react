@@ -1,18 +1,93 @@
-# React + Vite
+# Netflix Clone 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Netflix clone built with **React + Vite + TMDB API** featuring trailer playback and hover effects.
 
-Currently, two official plugins are available:
+## 🚀 Quick Start
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Open `http://localhost:5173`
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 📱 Features
+- Horizontal scrollable movie rows
+- YouTube trailer playback on poster click
+- Netflix-style hover effects (scale + shadow)
+- Responsive design (small/large posters)
+- Dynamic content from TMDB API
 
-Note: This will impact Vite dev & build performances.
+## 📂 Folder Structure
 
-## Expanding the ESLint configuration
+```
+netflix-clone/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.jsx                 # Main App
+│   ├── constants/
+│   │   └── constants.js        # API_KEY, imageUrl
+│   ├── components/
+│   │   ├── banner/
+│   │   │   ├── Banner.jsx
+│   │   │   └── Banner.css
+│   │   ├── navbar/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Navbar.css  
+│   │   └── rowpost/
+│   │       ├── RowPost.jsx
+│   │       └── RowPost.css
+│   └── urls.jsx                # API endpoints
+├── package.json
+├── vite.config.js
+└── .env                       # API keys (gitignore)
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 NPM Packages Used
+
+```bash
+npm install react-youtube      # YouTube trailers
+npm install axios              # TMDB API calls
+```
+
+## 🔧 Environment Setup
+
+1. Create `.env` file:
+```env
+VITE_API_KEY=your_tmdb_api_key
+VITE_IMAGE_URL=https://image.tmdb.org/t/p/w500/
+```
+
+2. Add to `.gitignore`:
+```
+.env
+```
+
+## 📡 API Endpoints (urls.jsx)
+
+```js
+export const originals = `discover/tv?api_key=${API_KEY}&with_networks=213`
+export const action = `discover/movie?api_key=${API_KEY}&with_genres=28`
+```
+
+## 🚀 Deploy to Vercel
+
+1. Push to GitHub
+2. Connect repo to Vercel
+3. Add Environment Variables in Vercel dashboard:
+   - `VITE_API_KEY`
+   - `VITE_IMAGE_URL`
+
+## 📚 Key Components
+
+- **App.jsx** - Layout container
+- **RowPost.jsx** - Movie rows + trailer modal
+- **Banner.jsx** - Hero section  
+- **Navbar.jsx** - Navigation bar
+
+***
+
+**React project** with proper security (env vars), error handling, and Netflix UI effects.
+
+ 
