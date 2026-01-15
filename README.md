@@ -2,6 +2,8 @@
 
 A responsive Netflix clone built with **React + Vite + TMDB API** featuring trailer playback and hover effects.
 
+**🔗 Live Demo**: [https://netfilx-react-dwjo3zgkv-anaswars-projects.vercel.app/](https://netfilx-react-dwjo3zgkv-anaswars-projects.vercel.app/)
+
 ## 🚀 Quick Start
 
 ```bash
@@ -55,7 +57,7 @@ npm install axios              # TMDB API calls
 
 1. Create `.env` file:
 ```env
-VITE_API_KEY=your_tmdb_api_key
+VITE_TMDB_API_KEY=your_tmdb_api_key
 VITE_IMAGE_URL=https://image.tmdb.org/t/p/w500/
 ```
 
@@ -71,13 +73,16 @@ export const originals = `discover/tv?api_key=${API_KEY}&with_networks=213`
 export const action = `discover/movie?api_key=${API_KEY}&with_genres=28`
 ```
 
-## 🚀 Deploy to Vercel
+## 🚀 Deployed on Vercel
 
-1. Push to GitHub
+ **Live**: [https://netfilx-react-dwjo3zgkv-anaswars-projects.vercel.app/](https://netfilx-react-dwjo3zgkv-anaswars-projects.vercel.app/)
+
+**Deployment Steps:**
+1. Push to GitHub 
 2. Connect repo to Vercel
 3. Add Environment Variables in Vercel dashboard:
-   - `VITE_API_KEY`
-   - `VITE_IMAGE_URL`
+   - `VITE_TMDB_API_KEY`
+   
 
 ## 📚 Key Components
 
@@ -90,4 +95,3 @@ export const action = `discover/movie?api_key=${API_KEY}&with_genres=28`
 
 **React project** with proper security (env vars), error handling, and Netflix UI effects.
 
- 
